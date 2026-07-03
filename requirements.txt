@@ -1,0 +1,17 @@
+langchain
+
+langgraph
+
+langchain-community
+
+langchain-ollama
+
+langchain-chroma
+
+chromadb
+
+pytest
+
+pydantic
+
+langsmith
